@@ -1,3 +1,5 @@
+
+
 # Efiquant
 
 <!--- These are examples. See https://shields.io for others or to customize this set of shields. You might want to include dependencies, project status and licence info here --->
@@ -54,11 +56,19 @@ yarn install
 To run Efiquant, use this command:
 
 ```
-npm run dev/ npm run start
+npm run dev
 
-or 
+or
 
-yarn dev/ yarn start
+npm run prod
+
+or
+
+yarn dev
+
+or
+
+yarn prod
 ```
 
 ## Contributing to Efiquant
